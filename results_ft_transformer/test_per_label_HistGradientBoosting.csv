@@ -1,0 +1,4 @@
+label,precision,recall,f1,roc_auc,pr_auc,support,threshold
+DDoS,1.0,1.0,1.0,1.0,1.0,269,0.5
+BruteForce,1.0,1.0,1.0,1.0,1.0,268,0.5
+Web,1.0,1.0,1.0,1.0,0.9999999999999999,272,0.5

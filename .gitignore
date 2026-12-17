@@ -1,0 +1,29 @@
+# Python environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Raw downloaded datasets (~7.8 GB; regenerate via download_datasets.py)
+data/
+
+# Regenerable intermediate parquet datasets (build via build_ft_parquets.py)
+datasets/
+paired_datasets/
+
+# Large regenerable baseline artifacts (build via allfiles/multivector.py)
+output/
+
+# Oversized Random Forest model binary (88.7 MB; regenerate via train_window_models.py)
+results_window_pipeline/rf_all.joblib
+
+# Redundant Drive extract & Colab dump containing cached personal Drive directory listing
+MultiVector-20261216T144305Z-1-001/
+colab_models_download_and_train.ipynb
+
+# OS / temporary artifacts
+.DS_Store
+Thumbs.db
+*.part
+*.zip

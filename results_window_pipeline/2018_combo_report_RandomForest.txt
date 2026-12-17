@@ -1,0 +1,14 @@
+                     precision    recall  f1-score   support
+
+             Benign     0.7447    0.8460    0.7921       500
+                Web     0.8157    0.7080    0.7580       500
+         BruteForce     0.6974    0.9220    0.7941       500
+     BruteForce+Web     0.8725    0.6160    0.7222       500
+               DDoS     0.6859    0.8560    0.7616       500
+           DDoS+Web     0.8242    0.6000    0.6944       500
+    DDoS+BruteForce     0.6820    0.8020    0.7371       500
+DDoS+BruteForce+Web     0.7696    0.6280    0.6916       500
+
+           accuracy                         0.7472      4000
+          macro avg     0.7615    0.7472    0.7439      4000
+       weighted avg     0.7615    0.7472    0.7439      4000

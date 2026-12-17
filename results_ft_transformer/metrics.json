@@ -1,0 +1,136 @@
+{
+  "HistGradientBoosting": {
+    "thresholds": {
+      "DDoS": 0.5,
+      "BruteForce": 0.5,
+      "Web": 0.5
+    },
+    "tuned": {
+      "macro_f1": 1.0,
+      "micro_f1": 1.0,
+      "samples_f1": 0.8754646840148699,
+      "exact_match": 1.0,
+      "hamming_loss": 0.0,
+      "jaccard_samples": 0.8754646840148699,
+      "macro_pr_auc": 1.0,
+      "macro_roc_auc": 1.0,
+      "combo_macro_f1": 1.0,
+      "any_attack_f1": 1.0,
+      "false_alarm_rate": 0.0,
+      "missed_attack_rate": 0.0
+    },
+    "at_0.5": {
+      "macro_f1": 1.0,
+      "micro_f1": 1.0,
+      "samples_f1": 0.8754646840148699,
+      "exact_match": 1.0,
+      "hamming_loss": 0.0,
+      "jaccard_samples": 0.8754646840148699,
+      "macro_pr_auc": 1.0,
+      "macro_roc_auc": 1.0,
+      "combo_macro_f1": 1.0,
+      "any_attack_f1": 1.0,
+      "false_alarm_rate": 0.0,
+      "missed_attack_rate": 0.0
+    },
+    "per_label_tuned": [
+      {
+        "label": "DDoS",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "support": 269,
+        "threshold": 0.5
+      },
+      {
+        "label": "BruteForce",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "support": 268,
+        "threshold": 0.5
+      },
+      {
+        "label": "Web",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 0.9999999999999999,
+        "support": 272,
+        "threshold": 0.5
+      }
+    ]
+  },
+  "FT-Transformer": {
+    "thresholds": {
+      "DDoS": 0.16,
+      "BruteForce": 0.5,
+      "Web": 0.5
+    },
+    "tuned": {
+      "macro_f1": 0.9987654320987654,
+      "micro_f1": 0.9987654320987654,
+      "samples_f1": 0.8754646840148699,
+      "exact_match": 0.9962825278810409,
+      "hamming_loss": 0.0012391573729863693,
+      "jaccard_samples": 0.8754646840148699,
+      "macro_pr_auc": 0.9999954105282481,
+      "macro_roc_auc": 0.999995393467015,
+      "combo_macro_f1": 0.996267825311943,
+      "any_attack_f1": 0.9978813559322034,
+      "false_alarm_rate": 0.029850746268656716,
+      "missed_attack_rate": 0.0
+    },
+    "at_0.5": {
+      "macro_f1": 0.9987608426270137,
+      "micro_f1": 0.9987639060568603,
+      "samples_f1": 0.8736059479553904,
+      "exact_match": 0.9962825278810409,
+      "hamming_loss": 0.0012391573729863693,
+      "jaccard_samples": 0.8736059479553904,
+      "macro_pr_auc": 0.9999954105282481,
+      "macro_roc_auc": 0.999995393467015,
+      "combo_macro_f1": 0.9962686567164178,
+      "any_attack_f1": 0.9978768577494692,
+      "false_alarm_rate": 0.014925373134328358,
+      "missed_attack_rate": 0.0021231422505307855
+    },
+    "per_label_tuned": [
+      {
+        "label": "DDoS",
+        "precision": 0.992619926199262,
+        "recall": 1.0,
+        "f1": 0.9962962962962963,
+        "roc_auc": 0.9999861804010448,
+        "pr_auc": 0.9999862315847446,
+        "support": 269,
+        "threshold": 0.16
+      },
+      {
+        "label": "BruteForce",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "support": 268,
+        "threshold": 0.5
+      },
+      {
+        "label": "Web",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "support": 272,
+        "threshold": 0.5
+      }
+    ]
+  }
+}
